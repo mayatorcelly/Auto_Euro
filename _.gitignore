@@ -1,0 +1,6 @@
+*.db
+*.backup.ods
+*.tmp.ods
+draw-history.csv
+combinacion.txt
+__pycache__/
