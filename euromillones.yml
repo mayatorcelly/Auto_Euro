@@ -2,7 +2,7 @@ name: Euromillones
 
 on:
   schedule:
-    - cron: "0 8 * * 1,4"   # martes y viernes, 08:00 UTC
+    - cron: "0 8 * * 1,4"   # lunes y jueves, 08:00 UTC
   workflow_dispatch:
 
 permissions:
